@@ -63,3 +63,22 @@ ponyatov@debian:~/Picat/doc$ ls -la
 -rw-r--r-- 1 ponyatov ponyatov 972685 Sep 13 01:02 picat_guide.pdf
 drwxr-xr-x 2 ponyatov ponyatov   4096 Nov 26 13:42 tex
 ```
+
+Also, you can [[0006 Install uPicat microlearning platform]] locally to use it interactively on your local workstation.
+
+#### 5. Environment setup
+
+To run `picat` you must configure some environment variables in your user profile:
+
+```
+ponyatov@debian:~$ grep env .profile 
+. ~/.setenv
+ponyatov@debian:~$ grep env .xsessionrc 
+. ~/.setenv
+```
+```
+ponyatov@debian:~$ grep -i picat .setenv 
+# Picat
+export PICATPATH=$HOME/Picat
+export PATH=$PICATPATH:$PATH
+```
