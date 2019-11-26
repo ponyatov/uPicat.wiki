@@ -1,8 +1,8 @@
-# 0006 Install uPicat microlearning platform
+# 0006 Install uPicat [[microlearning]] platform
 
 ![warning: under construction](under.png)
 
-`uPicat` microlearning platform is a fork of `uLearn` platform which was especially packed with Python/Flask/Picat integration to let you run `.pi` scripts interactively in a Web browser the way like Jupyter Notebook, and also integrate quiz/testing for lesson developers.
+`uPicat` [[microlearning platform]] is a fork of `uLearn` platform which was especially packed with Python/Flask/Picat integration to let you run `.pi` scripts interactively in a Web browser the way like Jupyter Notebook, and also integrate quiz/testing for lesson developers.
 
 #### 1. Install
 
