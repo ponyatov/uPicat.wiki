@@ -9,3 +9,4 @@
   * **shared backend** for native applications installed on mobile devices (Android) with hardware and interaction features not available in a Web browser (geolocation, instant notification, sensors, audio/video, on-device data processing, etc)
 * **social network** functionality targets user group forming on the base of learning themes, interests, training level and learning rates
 * a *server-side* and *on-device* **scripting engine** for providing complex interactive content, automation, and software development learning and research
+* **automated quiz testing** and **manual cross-checking** by users involved in the same lesson passing
