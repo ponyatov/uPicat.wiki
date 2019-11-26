@@ -3,6 +3,7 @@
 **[[uLearn]] platform** is a hardware & software system that provides [[microlearning]] services and facilities for its users. There are a lot of things must be provided by uLearn platform, which a bit differ from the other LMS systems due to orientation on mobile media:
 * **learning materials** storage and presentation
   * **document markup and render subsystem** targets on rich materials with a lot of math, vector diagrams, data plots, and interactive elements
+  * document-oriented object database, **knowledge representation & reasoning** subsystem
 * **user management** mostly oriented on users with flattened roles: every user can simultaneously act both as lessons author and learning consumer
 * **online server** runs in multiuser mode on a single dedicated node or distributed cloud infrastructure
   * provides a **Web interface** for generic PC and mobile devices, and
