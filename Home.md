@@ -5,7 +5,8 @@
 
 This is a demo course on Picat programming language implemented on top of the uLearn LMS platform. This platform is not ready for production, so all preview lesson drafts are provided at the project wiki: https://github.com/ponyatov/uPicat/wiki
 
-* first lesson: [[0000 What is Picat language?]]
+* first lesson: [0000 What is Picat language?](https://github.com/ponyatov/uPicat/wiki/0000-What-is-Picat-language%3F)
+* GitHub: https://github.com/ponyatov/uPicat
 
 #### MIT License
 
