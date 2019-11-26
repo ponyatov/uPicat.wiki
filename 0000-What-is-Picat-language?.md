@@ -14,9 +14,10 @@
 
 Next:
 * [[0001 Linux installation]]
+  * [[0004 Raspberry Pi installation]]
+  * [[0005 Installation from the source code]]
 * [[0002 Windows installation]]
 * [[0003 MacOS installation]]
-
 <hr>
 
 * Picat official site: http://picat-lang.org
