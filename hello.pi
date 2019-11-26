@@ -1,2 +1,5 @@
 main =>
     println("Hello World").
+
+main(Args) =>
+    printf("Hello with: %w\n",Args).
