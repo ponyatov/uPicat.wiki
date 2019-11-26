@@ -1,7 +1,7 @@
 # 0001 Linux installation
 
-1. Go to the official distribution download page: http://picat-lang.org/download.html
-1. Select the latest release which supports your OS and hardware platform (*), and download the binary installer file:
+#### 1. Go to the official distribution download page: http://picat-lang.org/download.html
+#### 2. Select the latest release which supports your OS and hardware platform (*), and download the binary installer file:
 ```
 ponyatov@debian:~$ uname -a
 Linux debian 4.9.0-11-amd64 #1 SMP Debian 4.9.189-3+deb9u2 (2019-11-11) x86_64 GNU/Linux
@@ -17,3 +17,35 @@ ponyatov@debian:~$ ls -la /tmp/picat*
 (*) If your system is not supported by the official binary distribution set, you can follow these lessons to make your own custom build:
 * [[0004 Raspberry Pi installation]]
 * [[0005 Installation from the source code]]
+
+#### 3. Unpack installation to your home directory:
+```sh
+$ cd ~
+~$ tar zx < /tmp/picat27b12_linux64.tar.gz
+```
+```
+ponyatov@debian:~$ ls -la Picat/
+total 4412
+drwxr-xr-x   5 ponyatov ponyatov    4096 Nov 26 13:23 .
+drwxr-xr-x 250 ponyatov ponyatov   12288 Nov 26 13:23 ..
+-rwxr-xr-x   1 ponyatov ponyatov    3540 Sep 11 18:22 README
+drwxr-xr-x   2 ponyatov ponyatov    4096 Sep 11 18:31 doc
+drwxr-xr-x   9 ponyatov ponyatov    4096 Sep 11 18:24 exs
+drwxr-xr-x   2 ponyatov ponyatov    4096 Sep 11 18:34 lib
+-rwxr-xr-x   1 ponyatov ponyatov 4485024 Sep 13 04:00 picat
+```
+##### Official distribution has ill access rights, it is good to fix it manually:
+```sh
+~$ chmod -x ~/Picat/README ~/Picat/doc/*
+```
+##### Your system must provide all dynamic libraries required to `Picat` runtime run:
+```
+ponyatov@debian:~/Picat$ ldd picat 
+        linux-vdso.so.1 (0x00007ffe6f19f000)
+        libpthread.so.0 => /lib/x86_64-linux-gnu/libpthread.so.0 (0x00007f2017247000)
+        libstdc++.so.6 => /usr/lib/x86_64-linux-gnu/libstdc++.so.6 (0x00007f2016ec5000)
+        libm.so.6 => /lib/x86_64-linux-gnu/libm.so.6 (0x00007f2016bc1000)
+        libgcc_s.so.1 => /lib/x86_64-linux-gnu/libgcc_s.so.1 (0x00007f20169aa000)
+        libc.so.6 => /lib/x86_64-linux-gnu/libc.so.6 (0x00007f201660b000)
+        /lib64/ld-linux-x86-64.so.2 (0x00007f2017464000)
+```
