@@ -82,3 +82,13 @@ ponyatov@debian:~$ grep -i picat .setenv
 export PICATPATH=$HOME/Picat
 export PATH=$PICATPATH:$PATH
 ```
+
+#### 6. Check installation
+
+```
+ponyatov@debian:~$ . ~/.setenv 
+ponyatov@debian:~$ which picat
+/home/ponyatov/Picat/picat
+ponyatov@debian:~$ picat --version
+Picat version 2.7b12
+```
