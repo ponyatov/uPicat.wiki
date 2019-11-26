@@ -38,3 +38,7 @@ yes
 
 Picat> _
 ```
+
+<hr>Next:
+
+* [[0010 .pi program structure]]
