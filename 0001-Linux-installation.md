@@ -49,3 +49,17 @@ ponyatov@debian:~/Picat$ ldd picat
         libc.so.6 => /lib/x86_64-linux-gnu/libc.so.6 (0x00007f201660b000)
         /lib64/ld-linux-x86-64.so.2 (0x00007f2017464000)
 ```
+
+#### 4. It is good to have a separate `doc/` directory for manuals:
+```sh
+$ cd ~/Picat/doc
+~/Picat/doc$ mkdir tex ; mv *.tex tex/
+~/Picat/doc$ wget -c -O book.pdf http://picat-lang.org/picatbook2015/constraint_solving_and_planning_with_picat.pdf
+```
+```
+ponyatov@debian:~/Picat/doc$ ls -la
+-rw-r--r-- 1 ponyatov ponyatov 735205 Feb  4  2019 book.pdf
+-rw-r--r-- 1 ponyatov ponyatov 407277 Sep 11 18:31 get_started.pdf
+-rw-r--r-- 1 ponyatov ponyatov 972685 Sep 13 01:02 picat_guide.pdf
+drwxr-xr-x 2 ponyatov ponyatov   4096 Nov 26 13:42 tex
+```
