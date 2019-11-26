@@ -34,7 +34,7 @@ drwxr-xr-x   9 ponyatov ponyatov    4096 Sep 11 18:24 exs
 drwxr-xr-x   2 ponyatov ponyatov    4096 Sep 11 18:34 lib
 -rwxr-xr-x   1 ponyatov ponyatov 4485024 Sep 13 04:00 picat
 ```
-##### Official distribution has ill access rights, it is good to fix it manually:
+##### [Official binary distribution has ill access rights](https://groups.google.com/forum/#!topic/picat-lang/jYWNIpUIB2U), it is good to fix it manually:
 ```sh
 ~$ chmod -x ~/Picat/README ~/Picat/doc/*
 ```
