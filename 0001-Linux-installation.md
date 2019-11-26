@@ -92,3 +92,8 @@ ponyatov@debian:~$ which picat
 ponyatov@debian:~$ picat --version
 Picat version 2.7b12
 ```
+
+<hr>
+Next:
+
+* [[000F picat run]]
