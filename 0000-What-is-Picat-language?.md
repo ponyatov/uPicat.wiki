@@ -12,8 +12,16 @@
 
 <hr>
 
+Next:
+* [[0001 Linux installation]]
+* [[0002 Windows installation]]
+* [[0003 MacOS installation]]
+
+<hr>
+
 * Picat official site: http://picat-lang.org
   * discussion on Google groups: https://groups.google.com/forum/#!forum/picat-lang
   * [A User’s Guide to Picat Version 2.7b12](https://github.com/ponyatov/uPicat/releases/download/261119-1411/manual.pdf)
   * [Constraint Solving and Planning with Picat](https://github.com/ponyatov/uPicat/releases/download/261119-1411/book.pdf) (c) Neng-Fa Zhou, Håkan Kjellerstrand, Jonathan Fruhman
-* uPicat draft lessons: https://github.com/ponyatov/uPicat/wiki
+    * [An Introduction to Tabled Logic Programming with Picat](https://www.linuxjournal.com/content/introduction-tabled-logic-programming-picat) (c) Sergii Dymchenko
+    * uPicat draft lessons: https://github.com/ponyatov/uPicat/wiki
